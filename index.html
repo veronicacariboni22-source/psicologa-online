@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veronica Maria Cariboni - Psicologa online Lecco</title>
+    <style>
+        /* Palette: Lilla Soft #b39ddb | Verde Menta #e8f5e9 | Viola Profondo #4a148c */
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            margin:0; 
+            background:#fff; 
+            color:#333; 
+            line-height:1.6; 
+            overflow-x: hidden;
+        }
+
+        /* Animazione delicata */
+        @keyframes breath {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        header { background: linear-gradient(135deg,#b39ddb,#d1c4e9); padding:60px 20px; text-align:center;}
+        
+        .hero { 
+            background:white; 
+            max-width:750px; 
+            margin:auto; 
+            padding:40px; 
+            border-radius:20px; 
+            box-shadow:0 15px 35px rgba(74, 20, 140, 0.1); 
+            text-align: center;
+        }
+
+        .logo {
+            width: 160px; /* Dimensione ottimizzata dopo il ritaglio */
+            height: auto;
+            margin-bottom: 10px;
+            animation: breath 5s ease-in-out infinite;
+        }
+
+        h1 { color:#4a148c; margin: 10px 0; font-size: 1.8rem; font-weight: 600; }
+        .subtitle { color: #6d1bc4; font-size: 1.1rem; margin-bottom: 25px; }
+
+        nav {
+            text-align:center; 
+            padding:15px; 
+            box-shadow:0 2px 10px rgba(0,0,0,0.05); 
+            background:white; 
+            position: sticky; 
+            top:0; 
+            z-index:100;
+        }
+        nav a { margin:0 15px; color:#7e57c2; text-decoration:none; font-weight:bold; transition: 0.3s; font-size: 0.95rem; }
+        nav a:hover { color:#81c784; }
+
+        section { padding:80px 20px; max-width:900px; margin:auto; }
+        
+        /* Layout Chi Sono */
+        .about-container {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 50px;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+
+        .profile-img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid #b39ddb;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+        }
+
+        .about-text { flex: 1; }
+        h2 { color:#7e57c2; border-bottom: 3px solid #c8e6c9; display: inline-block; padding-bottom: 5px; margin-bottom: 20px; }
+
+        .box { background:#e8f5e9; padding:35px; border-radius:18px; margin-top:20px; border-left: 8px solid #b39ddb; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+
+        .btn {
+            background:#7e57c2; 
+            color:white; 
+            padding:16px 30px; 
+            border-radius:10px; 
+            text-decoration:none; 
+            display:inline-block; 
+            transition: 0.4s; 
+            font-weight: bold; 
+            border:none; 
+            cursor:pointer;
+            box-shadow: 0 4px 15px rgba(126, 87, 194, 0.3);
+        }
+        .btn:hover { background:#81c784; transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+
+        .highlight-box { 
+            background: #f3e5f5; 
+            padding: 25px; 
+            border-radius: 12px; 
+            font-style: italic; 
+            color: #4a148c; 
+            margin-top: 30px; 
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        /* Form di contatto */
+        .contact-card {
+            max-width: 550px; 
+            margin: 40px auto; 
+            background: white; 
+            padding: 40px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 20px; border-radius: 8px; border: 1px solid #d1c4e9; box-sizing: border-box; font-family: inherit; }
+        label { display:block; margin-bottom: 8px; color: #4a148c; font-weight: bold; text-align: left; }
+
+        footer { background:#4a148c; color:rgba(255,255,255,0.8); text-align:center; padding:50px 20px; font-size: 0.85rem; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .about-container { flex-direction: column; text-align: center; }
+            .profile-img { width: 220px; height: 220px; }
+            header { padding: 40px 15px; }
+            .hero { padding: 30px 20px; }
+            nav a { margin: 0 8px; font-size: 0.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#chi-sono">Chi sono</a>
+    <a href="#servizi">Servizi</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contatti">Contatti</a>
+</nav>
+
+<header>
+    <div class="hero fade-in">
+        <img src="89330.png" alt="Logo Veronica Maria Cariboni" class="logo">
+        <h1>Trasformare il groviglio in fioritura</h1>
+        <p class="subtitle">Dott.ssa Veronica Maria Cariboni - Psicologa Online (Lecco)</p>
+        <a href="#contatti" class="btn">Prenota un colloquio conoscitivo</a>
+    </div>
+</header>
+
+<section id="chi-sono" class="fade-in">
+    <div class="about-container">
+        <img src="124185.png" alt="Dott.ssa Veronica Maria Cariboni" class="profile-img">
+        <div class="about-text">
+            <h2>Chi sono</h2>
+            <p>Sono la <strong>Dott.ssa Veronica Maria Cariboni</strong>, psicologa originaria di <strong>Lecco</strong> e iscritta all’Albo della Lombardia (n. 31342).</p>
+            <p>Dopo un percorso di studi in scienze dell'educazione e psicologia clinica, ho scelto di dedicare il mio lavoro all'ascolto e alla cura delle persone, nelle loro fragilità ma anche nelle loro risorse.</p>
+        </div>
+    </div>
+    
+    <p>Nella mia esperienza professionale ho sempre lavorato a contatto con la <strong>prima infanzia</strong> e nell'ambito della <strong>disabilità</strong>, accompagnando bambini, adolescenti e adulti. Come educatrice scolastica ho maturato una forte sensibilità verso i temi della <strong>genitorialità</strong> e del <strong>caregiving</strong>.</p>
+    
+    <p>Inoltre, ho seguito formazioni specifiche sul tema del <strong>lutto</strong> e della gestione dei <strong>momenti di crisi</strong> (depressione e sofferenza profonda), che mi permettono di sostenere le persone nei passaggi più delicati della loro vita.</p>
+
+    <p>Sebbene la mia base sia a Lecco, ricevo <strong>esclusivamente online</strong> tramite videochiamata, garantendo uno spazio di ascolto protetto e professionale ovunque tu sia.</p>
+
+    <div class="highlight-box">
+        "Credo che ogni persona abbia dentro di sé le risorse per stare meglio, a volte serve solo qualcuno che le aiuti a ritrovarle."
+    </div>
+</section>
+
+<section id="servizi" class="fade-in">
+    <h2>Servizi Online</h2>
+    <div class="box">
+        <p><strong>☁️ Depressione e Momenti di Crisi</strong><br>Supporto e ascolto per affrontare il senso di vuoto o i periodi di forte criticità.</p>
+        <p><strong>🌱 Gestione Ansia e Stress</strong><br>Tecniche mirate di rilassamento per favorire un ritorno al benessere quotidiano.</p>
+        <p><strong>🌸 Elaborazione del Lutto</strong><br>Uno spazio sicuro online per esplorare il dolore della perdita e integrare l'assenza.</p>
+        <p><strong>🌿 Supporto Relazionale e Genitorialità</strong><br>Migliorare la comunicazione e sostenere il ruolo di caregiver e genitori.</p>
+    </div>
+</section>
+
+<section id="faq" class="fade-in">
+    <h2>FAQ</h2>
+    <div class="box">
+        <p><strong>Le sedute sono detraibili?</strong><br>Sì, le prestazioni psicologiche sono detraibili dalle spese sanitarie come ogni visita medica.</p>
+        <p><strong>Come si svolge il colloquio online?</strong><br>Utilizziamo <strong>WhatsApp, Google Meet o Skype</strong>. È sufficiente una connessione stabile e un posto tranquillo per te.</p>
+        <p><strong>Riceve solo online?</strong><br>Sì, questa modalità mi permette di garantirti la massima flessibilità oraria e la comodità di svolgere la seduta in un ambiente per te familiare.</p>
+    </div>
+</section>
+
+<section id="contatti" class="fade-in" style="text-align: center; background: linear-gradient(to bottom, #fff, #f1f8e9); border-radius: 40px 40px 0 0;">
+    <h2>Contattami</h2>
+    <div class="contact-card">
+        <form action="https://formspree.io/f/mwvwvnnk" method="POST">
+            <label>Nome e Cognome</label>
+            <input type="text" name="name" placeholder="Inserisci il tuo nome" required>
+            <label>Tua Email</label>
+            <input type="email" name="_replyto" placeholder="E-mail per ricontattarti" required>
+            <label>Messaggio</label>
+            <textarea name="message" rows="5" placeholder="Scrivi qui la tua richiesta..." required></textarea>
+            <div style="font-size: 0.8rem; text-align: left; margin-bottom: 20px; color: #666;">
+                <input type="checkbox" required> Accetto il trattamento dei dati personali (GDPR).
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Invia Messaggio</button>
+        </form>
+    </div>
+    <p style="margin-top: 20px;">Oppure preferisci un contatto rapido?</p>
+    <a href="https://wa.me/393793593577" class="btn" style="background: #25D366; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">Scrivimi su WhatsApp</a>
+</section>
+
+<footer>
+    <p><strong>Dott.ssa Veronica Maria Cariboni</strong> | Psicologa (Albo Lombardia n. 31342)</p>
+    <p>P.IVA: 04268210137 | Lecco | Ricevo esclusivamente online</p>
+    <p style="margin-top: 20px; opacity: 0.6;">© 2026 Tutti i diritti riservati.</p>
+</footer>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(element => observer.observe(element));
+</script>
+
+</body>
+</html>
